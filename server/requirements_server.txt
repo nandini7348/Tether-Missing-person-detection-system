@@ -1,0 +1,8 @@
+fastapi 
+uvicorn[standard]
+python-jose[cryptography]
+python-multipart 
+pymongo
+pydantic
+argon2-cffi
+passlib
